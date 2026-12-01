@@ -13,3 +13,5 @@
 Removed after security review: `agent-reach` (over-broad "MUST USE" trigger; told Claude to run
 unpinned remote install instructions from github.com/Panniantong/Agent-Reach) and `humanizer`
 (duplicates the built-in anthropic-skills:humanizer).
+
+- `scenarist-mesokla` — personal scriptwriter skill uploaded by the repo owner (own work); profile/notes filled from sessions.
