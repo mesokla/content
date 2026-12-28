@@ -12,7 +12,7 @@ And just when it felt like it couldn't get worse, hackers stole 6.3 billion doll
 
 After that, big money started leaving. For the first time ever, more money went out of Bitcoin ETFs than came in. Even Strategy, Michael Saylor's company that only ever bought Bitcoin, sold around 7,000 this year.
 
-And in December, Anthropic, the AI company, published research about how quantum computers could one day break some encryption. They said it's only theory. But then the NSA told the US government to get ready faster, people panicked, and Bitcoin fell to 43 thousand.
+And in December, Anthropic, the AI company, published research about how quantum computers could one day break some encryption. They said it's only theory. But then the US National Security Agency told the government to get ready faster, people panicked, and Bitcoin fell to 43 thousand.
 
 So the forecast was 150 thousand, and we got 48. Only about a hundred thousand difference.
 
@@ -30,7 +30,7 @@ In part two, I'll tell you the good news nobody is even talking about.
 
 Після цього великі гроші почали йти. Уперше в історії з біткоїн-ETF вийшло більше грошей, ніж зайшло. Навіть Strategy, компанія Майкла Сейлора, яка завжди тільки купувала біткоїн, цього року продала близько 7000.
 
-А в грудні Anthropic, AI-компанія, опублікувала дослідження про те, як квантові комп'ютери колись могли б зламати деяке шифрування. Вони сказали, що це лише теорія. Але потім NSA сказала уряду США швидше готуватися, люди запанікували, і біткоїн упав до 43 тисяч.
+А в грудні Anthropic, AI-компанія, опублікувала дослідження про те, як квантові комп'ютери колись могли б зламати деяке шифрування. Вони сказали, що це лише теорія. Але потім Агентство національної безпеки США сказало уряду швидше готуватися, люди запанікували, і біткоїн упав до 43 тисяч.
 
 Тож прогноз був 150 тисяч, а в результаті маємо 48. Різниця всього лише якихось 100 тисяч.
 
