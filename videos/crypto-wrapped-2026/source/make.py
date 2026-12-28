@@ -127,6 +127,18 @@ cards['07-year'] = page('linear-gradient(160deg,#41295a,#2f0743)', '', 'Year tot
                ymin=35000, ymax=110000, color='#ff8fab'),
     f'BTC daily, CoinGecko, through {last:%b %d, %Y}')
 
+
+rows = [('Apr 1','Iran speech','Hit Iran “extremely hard”','−2.2%'),
+        ('late May','Crypto promise','“We will never let crypto down”','−$2,000'),
+        ('Dec 11','Fed comment','Fed is “killing the market”','→ $46.4k')]
+rb = ''.join(f'''<div style="border-top:2px solid #ffffff40;padding:34px 0;display:flex;gap:30px;align-items:center">
+<div style="width:170px;font-size:30px;font-weight:800;opacity:.75">{a}</div>
+<div style="flex:1"><div style="font-size:28px;font-weight:700;opacity:.7">{b}</div><div style="font-size:40px;font-weight:800;line-height:1.15;margin-top:6px">{c}</div></div>
+<div style="font-size:48px;font-weight:900;color:#ff6b6b;white-space:nowrap">{e}</div></div>''' for a,b,c,e in rows)
+cards['01b-trump'] = page('linear-gradient(160deg,#0b1f4d,#9b1c31)', '', 'Featured artist:<br>Trump',
+    '<div class="sub">What Bitcoin did after he spoke</div>', f'<div style="width:100%">{rb}</div>',
+    'CoinDesk (Apr 2), Yahoo Finance (May), Bitcoin.com (Dec 11)')
+
 for n, html in cards.items():
     open(f'{out}/{n}.html','w').write(html)
 print(len(cards), 'cards; change', round(ch,1))
