@@ -72,8 +72,8 @@ body = line_chart(days, marks=[
     (d(2026,2,28), 'Iran war|oil ↑', '#ffd166', 'start'),
     (d(2026,9,16), 'Sep 16 hike|3.75–4.00%', '#ff6b6b', 'end'),
     (d(2026,12,9), 'Dec 9 hike|4.00–4.25%', '#ff6b6b', 'end')], ymin=35000, ymax=110000)
-cards['01-fed'] = page('linear-gradient(160deg,#1d2b64,#5b247a)', '', 'Top artist:<br>the Fed',
-    '<div class="sub">Rates went up twice in 2026.<br>Bitcoin price (USD), daily</div>', body,
+cards['01-fed'] = page('linear-gradient(160deg,#1d2b64,#5b247a)', '', 'The Fed raised<br>rates twice',
+    '<div class="sub">Bitcoin price (USD), daily</div>', body,
     'Rates: Federal Reserve, Sep 16 & Dec 9, 2026 · BTC: CoinGecko')
 
 # 2 CLARITY vote
@@ -92,28 +92,28 @@ def bars(items, maxv, line=None, unit=''):
         s.append(f'<text x="0" y="{y-16:.0f}" font-size="32" font-weight="800" fill="#ffd166" text-anchor="start">{lab}</text>')
     s.append('</svg>'); return ''.join(s)
 
-cards['02-clarity'] = page('linear-gradient(160deg,#3a1c71,#d76d77)', '', 'Biggest heartbreak:<br>CLARITY Act',
+cards['02-clarity'] = page('linear-gradient(160deg,#3a1c71,#d76d77)', '', 'CLARITY Act<br>blocked',
     '<div class="sub">Senate vote to start debate, Sep 15</div>',
     bars([('Yes',49,'#ffffffcc','49'),('No',50,'#ff4d6d','50')], 70, (60,'60 votes needed')),
     'Source: The Block, Sep 15, 2026')
 
-cards['03-binance'] = page('linear-gradient(160deg,#141e30,#8e0e00)', '', 'Most shocking moment:<br>Binance hack',
+cards['03-binance'] = page('linear-gradient(160deg,#141e30,#8e0e00)', '', 'Binance<br>hack',
     '<div class="big">$6.3B</div><div class="sub">stolen in about 20 minutes</div>',
     bars([('Bybit 2025',1.5,'#ffffff88','$1.5B'),('Binance 2026',6.3,'#f3ba2f','$6.3B')], 7.5),
     'Biggest crypto hack ever · All 2026 thefts: $10B+ (Chainalysis) · Al Jazeera, Oct 30, 2026')
 
-cards['04-etf'] = page('linear-gradient(160deg,#0f2027,#2c5364)', '', 'On repeat:<br>ETF outflows',
+cards['04-etf'] = page('linear-gradient(160deg,#0f2027,#2c5364)', '', 'Money left<br>Bitcoin ETFs',
     '<div class="sub">US spot Bitcoin ETFs, net flows</div>',
     bars([('2024 + 2025',56.6,'#06d6a0','+$56.6B'),('2026',7.5,'#ff4d6d','−$7.5B')], 65),
     'First year with net outflows · Worst month: Nov, −$6.2B · Benzinga, Crypto Briefing (to Dec 22)')
 
-cards['05-saylor'] = page('linear-gradient(160deg,#232526,#e65c00)', '', 'Plot twist:<br>Saylor sold',
+cards['05-saylor'] = page('linear-gradient(160deg,#232526,#e65c00)', '', 'Strategy sold<br>Bitcoin',
     '<div class="big">~7,000 BTC</div><div class="sub">Strategy sold Bitcoin for the first time in years</div>',
     bars([('May',32,'#fff','32'),('Jul',3588,'#ffb703','3,588'),('Aug',3328,'#ffb703','3,328')], 4200),
     'BTC sold per month · Strategy filings via Fortune, Bloomberg Law')
 
 qd = [x for x in days if d(2026,11,24) <= x <= d(2026,12,14)]
-cards['06-quantum'] = page('linear-gradient(160deg,#000000,#434343)', '', 'Scariest track:<br>quantum',
+cards['06-quantum'] = page('linear-gradient(160deg,#000000,#434343)', '', 'Quantum<br>panic',
     '<div class="sub">Bitcoin price (USD), daily · intraday low ~$40.8k</div>',
     line_chart(qd, marks=[(d(2026,12,2),'NSA warning|Dec 2','#a0c4ff','end')],
                notes=[(d(2026,12,6), k(D[d(2026,12,6)]),'down')], ymin=35000, ymax=68000, color='#a0c4ff'),
@@ -121,7 +121,7 @@ cards['06-quantum'] = page('linear-gradient(160deg,#000000,#434343)', '', 'Scari
 
 last = days[-1]; first = days[0]
 ch = (D[last]/D[first]-1)*100
-cards['07-year'] = page('linear-gradient(160deg,#41295a,#2f0743)', '', 'Year total:<br>Bitcoin',
+cards['07-year'] = page('linear-gradient(160deg,#41295a,#2f0743)', '', 'Bitcoin<br>in 2026',
     f'<div class="big">{ch:.0f}%</div><div class="sub">{k(D[first])} on Jan 1 → {k(D[last])} now</div>',
     line_chart(days, notes=[(d(2026,1,15), 'peak '+k(D[d(2026,1,15)]),'up'), (d(2026,12,6), 'low '+k(D[d(2026,12,6)]),'down') ],
                ymin=35000, ymax=110000, color='#ff8fab'),
@@ -135,7 +135,7 @@ rb = ''.join(f'''<div style="border-top:2px solid #ffffff40;padding:34px 0;displ
 <div style="width:170px;font-size:30px;font-weight:800;opacity:.75">{a}</div>
 <div style="flex:1"><div style="font-size:28px;font-weight:700;opacity:.7">{b}</div><div style="font-size:40px;font-weight:800;line-height:1.15;margin-top:6px">{c}</div></div>
 <div style="font-size:48px;font-weight:900;color:#ff6b6b;white-space:nowrap">{e}</div></div>''' for a,b,c,e in rows)
-cards['01b-trump'] = page('linear-gradient(160deg,#0b1f4d,#9b1c31)', '', 'Featured artist:<br>Trump',
+cards['01b-trump'] = page('linear-gradient(160deg,#0b1f4d,#9b1c31)', '', 'Trump spoke.<br>Bitcoin fell.',
     '<div class="sub">What Bitcoin did after he spoke</div>', f'<div style="width:100%">{rb}</div>',
     'CoinDesk (Apr 2), Yahoo Finance (May), Bitcoin.com (Dec 11)')
 
