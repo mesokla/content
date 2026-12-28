@@ -8,15 +8,15 @@ It all started with the war with Iran. Oil got expensive, prices went up, and th
 
 Then the Senate broke everyone's heart. The CLARITY Act, the law that was supposed to finally give crypto clear rules in America, got blocked. So crypto still doesn't know the rules of the game.
 
-And just when it felt like it couldn't get worse, hackers stole 6.3 billion dollars from Binance in about 20 minutes. It's the biggest crypto hack ever.
+And just when it felt like it couldn't get worse, hackers stole 6.3 billion dollars from Binance in about 20 minutes. It's the biggest crypto hack ever, four times bigger than the last record.
 
 After that, big money started leaving. For the first time ever, more money went out of Bitcoin ETFs than came in. Even Strategy, Michael Saylor's company that only ever bought Bitcoin, sold around 7,000 this year.
 
-And in December, something happened that nobody expected either. Anthropic, the AI company, published research where their AI found a new way a quantum computer could break some encryption. They said it's only theory. Computers that powerful don't even exist yet, and it's not even the encryption Bitcoin uses. But then the NSA told the US government to get ready faster, and people panicked anyway. A few days later Bitcoin was at 43 thousand.
+And in December, Anthropic, the AI company, published research about how quantum computers could one day break some encryption. They said it's only theory. But then the NSA told the US government to get ready faster, people panicked, and Bitcoin fell to 43 thousand.
 
-So, the year total. In January Bitcoin was almost at 97 thousand. Now it's around 48. Big banks said 150. They were only off by about a hundred thousand.
+So the forecast was 150 thousand, and we got 48. Only about a hundred thousand difference.
 
-That was the hard part of the year. In part two, the good news nobody talked about.
+In part two, I'll tell you the good news nobody is even talking about.
 
 ## UA
 
@@ -26,12 +26,12 @@ That was the hard part of the year. In part two, the good news nobody talked abo
 
 Потім Сенат розбив усім серце. CLARITY Act, закон, який мав нарешті дати крипті зрозумілі правила в Америці, заблокували. Тож крипта досі не знає правил гри.
 
-І саме коли здавалося, що гірше вже не буде, хакери вкрали з Binance 6,3 мільярда доларів приблизно за 20 хвилин. Це найбільший крипто-хак в історії.
+І саме коли здавалося, що гірше вже не буде, хакери вкрали з Binance 6,3 мільярда доларів приблизно за 20 хвилин. Це найбільший крипто-хак в історії, учетверо більший за попередній рекорд.
 
 Після цього великі гроші почали йти. Уперше в історії з біткоїн-ETF вийшло більше грошей, ніж зайшло. Навіть Strategy, компанія Майкла Сейлора, яка завжди тільки купувала біткоїн, цього року продала близько 7000.
 
-А в грудні сталося те, чого теж ніхто не чекав. Anthropic, AI-компанія, опублікувала дослідження, де їхній AI знайшов новий спосіб, як квантовий комп'ютер міг би зламати деяке шифрування. Вони сказали, що це лише теорія. Таких потужних комп'ютерів ще навіть не існує, і це навіть не те шифрування, яке використовує біткоїн. Але потім NSA сказала уряду США швидше готуватися, і люди все одно запанікували. За кілька днів біткоїн був уже на 43 тисячах.
+А в грудні Anthropic, AI-компанія, опублікувала дослідження про те, як квантові комп'ютери колись могли б зламати деяке шифрування. Вони сказали, що це лише теорія. Але потім NSA сказала уряду США швидше готуватися, люди запанікували, і біткоїн упав до 43 тисяч.
 
-Тож підсумок року. У січні біткоїн коштував майже 97 тисяч. Зараз близько 48. Великі банки казали 150. Помилились усього на якихось сто тисяч.
+Тож прогноз був 150 тисяч, а в результаті маємо 48. Різниця всього лише якихось 100 тисяч.
 
-Це була важка частина року. А в другій частині — хороші новини, про які ніхто не говорив.
+А в другій частині розкажу про хороші новини, про які ніхто навіть не говорить.
