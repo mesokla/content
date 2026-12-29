@@ -1,33 +1,33 @@
-# Crypto Recap 2026 — Part 2 (draft)
+# Crypto Recap 2026 — Part 2 (draft v2)
 
 ## EN
 
-In part one, everything went wrong. But almost every bad story of 2026 had a good side, and nobody talked about it.
+This year Bitcoin fell from almost 97 thousand to 43. And everyone said crypto is dead. Again. But while everyone was staring at the chart, the biggest companies in the world were quietly moving in. And almost every bad story of 2026 had a good side.
 
-America didn't get its crypto law. But Europe did. Since July, crypto in the EU has clear rules. And just a few days ago, Ukraine signed its own crypto law too.
+America didn't get its crypto law. But Europe did. Since July, all crypto companies in the EU have to follow the same clear rules. That means more protection for normal people, and banks can finally work with crypto without being scared. And just a few days ago, Ukraine signed its own crypto law too.
 
-Binance lost 6.3 billion dollars. But it covered everything with its own money in about two days, so users didn't lose their coins.
+Binance was hacked for 6.3 billion dollars. Sounds like a disaster, right? But Binance paid for everything with its own money in about two days. So people who kept their coins there didn't lose anything.
 
-Big money was leaving Bitcoin ETFs. But Visa was doing the opposite. Its stablecoin payments grew 15 times in one year, to more than 20 billion dollars a year. And together with Mastercard and Google, it's building a way for AI to pay for things by itself.
+Big investors were taking money out of Bitcoin. But Visa was doing the opposite. Visa started moving real money between banks with stablecoins, because it's faster and cheaper than old bank transfers. In one year this grew 15 times, to more than 20 billion dollars a year. And together with Mastercard and Google, Visa is building a system where AI can pay for things online by itself.
 
-After the quantum panic, Coinbase, Kraken and BNY, one of the oldest banks in America, teamed up to get Ethereum ready for quantum computers.
+Remember the quantum panic? Right after it, Coinbase, Kraken and BNY, one of the oldest banks in America, teamed up to protect crypto from quantum computers. So they're fixing the problem before it even exists.
 
-And there was more. Nasdaq got permission to test stocks on the blockchain. Robinhood launched its own blockchain. And prediction markets did a record 50 billion dollars in one month.
+And there's more. Nasdaq got permission to test stocks on the blockchain, and Robinhood launched its own blockchain. The idea is simple: you could buy shares any time, even at night or on weekends. And prediction markets, where people bet on real events like elections or sports, did a record 50 billion dollars in just one month.
 
-So yes, the price had a bad year. But crypto itself had a pretty good one. Happy New Year, and see you in 2027.
+So yes, the price had a bad year. But crypto itself grew up a lot. Happy New Year, and see you in 2027.
 
 ## UA
 
-У першій частині все пішло не так. Але майже в кожної поганої історії 2026 року була хороша сторона, і про неї ніхто не говорив.
+Цього року біткоїн упав майже з 97 тисяч до 43. І всі знову казали, що крипта мертва. Але поки всі дивилися на графік, найбільші компанії світу тихенько заходили в крипту. І майже в кожної поганої історії 2026 року була хороша сторона.
 
-Америка не отримала свій крипто-закон. Зате Європа отримала. З липня крипта в ЄС має зрозумілі правила. А буквально кілька днів тому Україна теж підписала свій крипто-закон.
+Америка не отримала свій крипто-закон. Зате Європа отримала. З липня всі крипто-компанії в ЄС мають працювати за однаковими зрозумілими правилами. Це означає більше захисту для звичайних людей, і банки нарешті можуть працювати з криптою без страху. А буквально кілька днів тому Україна теж підписала свій крипто-закон.
 
-Binance втратила 6,3 мільярда доларів. Але приблизно за два дні покрила все власними грошима, тож користувачі не втратили свої монети.
+Binance зламали на 6,3 мільярда доларів. Звучить як катастрофа, правда? Але Binance приблизно за два дні покрила все власними грошима. Тож люди, які тримали там монети, нічого не втратили.
 
-Великі гроші йшли з біткоїн-ETF. А Visa робила протилежне. Її платежі в стейблкоїнах за рік зросли в 15 разів, до понад 20 мільярдів доларів на рік. А разом з Mastercard і Google вона будує спосіб, щоб AI сам платив за речі.
+Великі інвестори виводили гроші з біткоїна. А Visa робила протилежне. Visa почала переказувати справжні гроші між банками за допомогою стейблкоїнів, бо це швидше і дешевше за старі банківські перекази. За рік це зросло в 15 разів, до понад 20 мільярдів доларів на рік. А разом з Mastercard і Google Visa будує систему, де AI зможе сам платити за щось в інтернеті.
 
-Після квантової паніки Coinbase, Kraken і BNY, один із найстаріших банків Америки, об'єдналися, щоб підготувати Ethereum до квантових комп'ютерів.
+Пам'ятаєте квантову паніку? Одразу після неї Coinbase, Kraken і BNY, один із найстаріших банків Америки, об'єдналися, щоб захистити крипту від квантових комп'ютерів. Тобто вони вирішують проблему ще до того, як вона з'явилася.
 
-І це ще не все. Nasdaq отримав дозвіл тестувати акції на блокчейні. Robinhood запустив власний блокчейн. А ринки прогнозів зробили рекордні 50 мільярдів доларів за один місяць.
+І це ще не все. Nasdaq отримав дозвіл тестувати акції на блокчейні, а Robinhood запустив власний блокчейн. Ідея проста: купувати акції будь-коли, навіть уночі чи на вихідних. А ринки прогнозів, де люди роблять ставки на реальні події, як-от вибори чи спорт, зробили рекордні 50 мільярдів доларів лише за один місяць.
 
-Тож так, у ціни був поганий рік. Зате в самої крипти він був досить непоганий. З Новим роком і до зустрічі у 2027-му.
+Тож так, у ціни був поганий рік. Зате сама крипта дуже подорослішала. З Новим роком і до зустрічі у 2027-му.
