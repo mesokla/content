@@ -2,9 +2,9 @@
 
 ## EN
 
-Like we say in Ukraine, «нема лиха без добра». It means there's no bad without good. And almost every bad story of 2026 had a good side.
+Almost every bad story of 2026 had a good side.
 
-So America didn't get its crypto law. But Europe did. Since July, all crypto companies in the EU have to follow the same clear rules. That means more protection for normal people, and banks can finally work with crypto without being scared. And just recently Ukraine signed its own law too. Ukrainians are not very happy about it though, because they'll have to pay taxes.
+So America didn't get its crypto law. But Europe did. Since July, all crypto companies in the EU have to follow the same clear rules. That means more protection for normal people, and banks can finally work with crypto without being scared.
 
 Binance was hacked for 6.3 billion dollars. Sounds like a disaster, but in about two days they covered everything with their own money. So people who kept their coins there didn't lose anything.
 
